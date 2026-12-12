@@ -6,13 +6,13 @@
 /*   By: totekin <totekin@student.42kocaeli.com.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 03:09:28 by totekin           #+#    #+#             */
-/*   Updated: 2026/12/12 03:10:24 by totekin          ###   ########.fr       */
+/*   Updated: 2026/12/12 03:22:58 by totekin          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef LIBFT_H
 # define LIBFT_H
 
-
+int ft_isdigit(int  c);
 
 #endif
