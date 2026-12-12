@@ -6,7 +6,7 @@
 /*   By: totekin <totekin@student.42kocaeli.com.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 03:09:28 by totekin           #+#    #+#             */
-/*   Updated: 2026/12/12 03:25:26 by totekin          ###   ########.fr       */
+/*   Updated: 2026/12/12 03:36:48 by totekin          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,5 +14,7 @@
 # define LIBFT_H
 
 int	ft_isdigit(int c);
+int	ft_isalpha(int c);
+
 
 #endif
