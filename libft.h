@@ -6,7 +6,7 @@
 /*   By: totekin <totekin@student.42kocaeli.com.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 03:09:28 by totekin           #+#    #+#             */
-/*   Updated: 2026/12/13 08:20:05 by totekin          ###   ########.fr       */
+/*   Updated: 2026/12/14 01:26:00 by totekin          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,5 +30,6 @@ void	*ft_memset(void *b, int c, size_t len);
 void	ft_bzero(void *s, size_t n);
 void	*ft_memchr(const void *s, int c, size_t n);
 int		ft_memcmp(const void *s1, const void *s2, size_t n);
-void	*ft_memcpy(void *dst, const void *src, size_t n)
+void	*ft_memcpy(void *dst, const void *src, size_t n);
+
 #endif
