@@ -17,7 +17,8 @@ SRCS	= ft_isalnum.c \
 		  ft_memset.c \
 		  ft_bzero.c \
 		  ft_memchr.c \
-		  ft_memcmp.c
+		  ft_memcmp.c \
+		  ft_memcpy.c
 
 OBJS	= $(SRCS:.c=.o)
 
