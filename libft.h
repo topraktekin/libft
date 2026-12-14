@@ -6,7 +6,7 @@
 /*   By: totekin <totekin@student.42kocaeli.com.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 03:09:28 by totekin           #+#    #+#             */
-/*   Updated: 2026/12/14 02:02:39 by totekin          ###   ########.fr       */
+/*   Updated: 2026/12/15 00:32:04 by totekin          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,5 +34,6 @@ void	*ft_memcpy(void *dst, const void *src, size_t n);
 void	*ft_memmove(void *dst, const void *src, size_t len);
 size_t	ft_strlcpy(char *dst, const char *src, size_t dstsize);
 size_t	ft_strlcat(char *dst, const char *src, size_t dstsize);
+char	*ft_strnstr(const char *haystack, const char *needle, size_t len);
 
 #endif
