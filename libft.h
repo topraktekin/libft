@@ -6,7 +6,7 @@
 /*   By: totekin <totekin@student.42kocaeli.com.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 03:09:28 by totekin           #+#    #+#             */
-/*   Updated: 2026/12/17 14:45:55 by totekin          ###   ########.fr       */
+/*   Updated: 2026/12/18 03:29:45 by totekin          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -49,5 +49,6 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char));
 void	ft_striteri(char *s, void (*f)(unsigned int, char*));
 char	*ft_strtrim(char const *s1, char const *set);
 char	*ft_itoa(int n);
+char	**ft_split(char const *s, char c);
 
 #endif
