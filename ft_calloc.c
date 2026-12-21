@@ -6,11 +6,12 @@
 /*   By: totekin <totekin@student.42kocaeli.com.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 12:22:46 by totekin           #+#    #+#             */
-/*   Updated: 2026/12/15 12:51:45 by totekin          ###   ########.fr       */
+/*   Updated: 2026/12/21 03:10:21 by totekin          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+#include <stdint.h>
 
 void	*ft_calloc(size_t count, size_t size)
 {
