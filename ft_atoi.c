@@ -12,7 +12,7 @@
 
 #include "libft.h"
 
-int	ft_atoi(const char *str)
+int	ft_atoi(const char *nptr)
 {
 	size_t	i;
 	int		sign;
@@ -21,18 +21,18 @@ int	ft_atoi(const char *str)
 	num = 0;
 	sign = 1;
 	i = 0;
-	while (str[i] == 32 || (str[i] >= 9 && str[i] <= 13))
+	while (nptr[i] == 32 || (nptr[i] >= 9 && nptr[i] <= 13))
 		i++;
-	if (str[i] == '-' || str[i] == '+')
+	if (nptr[i] == '-' || nptr[i] == '+')
 	{
-		if (str[i] == '-' && sign != -1)
+		if (nptr[i] == '-' && sign != -1)
 			sign = -1;
 		i++;
 	}
-	while (ft_isdigit(str[i]))
+	while (ft_isdigit(nptr[i]))
 	{
 		num = num * 10;
-		num = num + str[i] - '0';
+		num = num + nptr[i] - '0';
 		i++;
 	}
 	return (sign * num);

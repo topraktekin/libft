@@ -13,16 +13,16 @@
 #include "libft.h"
 #include <stdint.h>
 
-void	*ft_calloc(size_t count, size_t size)
+void	*ft_calloc(size_t nmemb, size_t size)
 {
 	size_t	tsize;
 	void	*p;
 
-	if (count != 0 && size > SIZE_MAX / count)
+	if (nmemb != 0 && size > SIZE_MAX / nmemb)
 	{
 		return (NULL);
 	}
-	tsize = count * size;
+	tsize = nmemb * size;
 	p = malloc(tsize);
 	if (!p)
 		return (NULL);

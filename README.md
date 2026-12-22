@@ -42,9 +42,9 @@ Hepsi tek bir karakter alır; koşul sağlanıyorsa sıfırdan farklı bir değe
 | `char *ft_strrchr(const char *s, int c)` | `ft_strchr` ile aynı, ama son geçtiği yeri bulur | Karakterin son geçtiği yerin adresi; yoksa `NULL` |
 | `int ft_strncmp(const char *s1, const char *s2, size_t n)` | İki string'in en fazla ilk `n` karakterini karşılaştırır. Karakterler `unsigned char` olarak karşılaştırılır | Eşitse `0`; değilse ilk farklı karakterlerin farkı (negatif ya da pozitif) |
 | `char *ft_strnstr(const char *big, const char *little, size_t len)` | `big`'in ilk `len` karakteri içinde `little` string'ini arar | `little`'ın başladığı yerin adresi; bulunamazsa `NULL`; `little` boşsa `big` |
-| `size_t ft_strlcpy(char *dst, const char *src, size_t dstsize)` | `src`'yi `dst`'ye kopyalar; en fazla `dstsize - 1` karakter yazar ve sonuna `\0` koyar | `src`'nin uzunluğu. Sonuç `dstsize`'dan büyük ya da eşitse kopya kesilmiş demektir |
-| `size_t ft_strlcat(char *dst, const char *src, size_t dstsize)` | `src`'yi `dst`'nin sonuna ekler; toplam boyut `dstsize`'ı aşmaz ve sonuna `\0` koyar | Oluşturmaya çalıştığı string'in uzunluğu (`dst` + `src`). `dstsize`, `dst`'nin uzunluğundan küçükse `dstsize + ft_strlen(src)` |
-| `int ft_atoi(const char *str)` | String'i tam sayıya çevirir. Baştaki boşlukları atlar, tek bir `+` ya da `-` işaretini okur, sonra rakam olmayan ilk karaktere kadar devam eder | Okunan sayı; hiç rakam yoksa `0` |
+| `size_t ft_strlcpy(char *dst, const char *src, size_t size)` | `src`'yi `dst`'ye kopyalar; en fazla `size - 1` karakter yazar ve sonuna `\0` koyar | `src`'nin uzunluğu. Sonuç `size`'dan büyük ya da eşitse kopya kesilmiş demektir |
+| `size_t ft_strlcat(char *dst, const char *src, size_t size)` | `src`'yi `dst`'nin sonuna ekler; toplam boyut `size`'ı aşmaz ve sonuna `\0` koyar | Oluşturmaya çalıştığı string'in uzunluğu (`dst` + `src`). `size`, `dst`'nin uzunluğundan küçükse `size + ft_strlen(src)` |
+| `int ft_atoi(const char *nptr)` | String'i tam sayıya çevirir. Baştaki boşlukları atlar, tek bir `+` ya da `-` işaretini okur, sonra rakam olmayan ilk karaktere kadar devam eder | Okunan sayı; hiç rakam yoksa `0` |
 
 #### Bellek
 
@@ -52,10 +52,10 @@ Bu fonksiyonlar string'lerle değil, ham byte'larla çalışır; `\0` görünce 
 
 | Prototip | Ne yapar? | Ne döndürür? |
 |---|---|---|
-| `void *ft_memset(void *b, int c, size_t len)` | `b`'nin ilk `len` byte'ını `c` değeriyle doldurur | `b` |
+| `void *ft_memset(void *s, int c, size_t n)` | `s`'nin ilk `n` byte'ını `c` değeriyle doldurur | `s` |
 | `void ft_bzero(void *s, size_t n)` | `s`'nin ilk `n` byte'ını sıfırlar | Yok |
-| `void *ft_memcpy(void *dst, const void *src, size_t n)` | `src`'den `dst`'ye `n` byte kopyalar. İki bölge çakışıyorsa sonuç tanımsızdır | `dst` |
-| `void *ft_memmove(void *dst, const void *src, size_t len)` | `ft_memcpy` ile aynı işi yapar, ama bölgeler çakışsa bile doğru kopyalar (gerekirse sondan başa doğru kopyalar) | `dst` |
+| `void *ft_memcpy(void *dest, const void *src, size_t n)` | `src`'den `dest`'e `n` byte kopyalar. İki bölge çakışıyorsa sonuç tanımsızdır | `dest` |
+| `void *ft_memmove(void *dest, const void *src, size_t n)` | `ft_memcpy` ile aynı işi yapar, ama bölgeler çakışsa bile doğru kopyalar (gerekirse sondan başa doğru kopyalar) | `dest` |
 | `void *ft_memchr(const void *s, int c, size_t n)` | `s`'nin ilk `n` byte'ı içinde `c` byte'ını arar | Byte'ın ilk geçtiği yerin adresi; yoksa `NULL` |
 | `int ft_memcmp(const void *s1, const void *s2, size_t n)` | İki bellek bölgesinin ilk `n` byte'ını karşılaştırır | Eşitse `0`; değilse ilk farklı byte'ların farkı |
 
@@ -65,8 +65,8 @@ Bu iki fonksiyon `malloc` kullanır; döndürdükleri adres işi bitince `free` 
 
 | Prototip | Ne yapar? | Ne döndürür? |
 |---|---|---|
-| `void *ft_calloc(size_t count, size_t size)` | `count` adet, her biri `size` byte olan eleman için bellek ayırır ve tamamını sıfırlar. `count * size` taşarsa bellek ayırmaz | Ayrılan belleğin adresi; hata ya da taşma olursa `NULL` |
-| `char *ft_strdup(const char *s1)` | `s1` için yeni bellek ayırıp string'i oraya kopyalar | Kopyanın adresi; bellek ayrılamazsa `NULL` |
+| `void *ft_calloc(size_t nmemb, size_t size)` | `nmemb` adet, her biri `size` byte olan eleman için bellek ayırır ve tamamını sıfırlar. `nmemb * size` taşarsa bellek ayırmaz | Ayrılan belleğin adresi; hata ya da taşma olursa `NULL` |
+| `char *ft_strdup(const char *s)` | `s` için yeni bellek ayırıp string'i oraya kopyalar | Kopyanın adresi; bellek ayrılamazsa `NULL` |
 
 ### Part 2 – Ek fonksiyonlar
 
@@ -132,10 +132,10 @@ typedef struct s_list
 
 ### Derleme
 
-Depoyu indirip klasörün içinde `make` çalıştırmak yeterlidir:
+Proje, intra'daki proje sayfasında verilen git deposundan çekilip derlenir. Depo adresini proje sayfasından kopyalayıp aşağıdaki `<intra_depo_adresi>` yerine yazın:
 
 ```sh
-git clone https://github.com/topraktekin/libft.git
+git clone <intra_depo_adresi> libft
 cd libft
 make
 ```
@@ -190,6 +190,7 @@ cc -Wall -Wextra -Werror main.c libft.a -o program
 - `man` sayfaları (`man strlcpy`, `man memmove`, `man calloc` gibi): Part 1 fonksiyonlarının beklenen davranışı için
 - Projenin subject dosyası: Part 2 ve Part 3 fonksiyonlarının tanımları için
 - [Linked List in C – GeeksforGeeks](https://www.geeksforgeeks.org/c/linked-list-in-c/): bağlı liste temelleri, Part 3 için
+- [C Pointer to Pointer – W3Schools](https://www.w3schools.com/c/c_pointer_to_pointer.php): çift pointer mantığı, `ft_split`'in `char **` dönüş değeri ve `t_list **` parametreleri için
 
 ### Yapay zekâ kullanımı
 
