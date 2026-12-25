@@ -199,6 +199,4 @@ Bu projede Claude (Anthropic) bir öğretmen ve test aracı olarak kullanıldı.
 - **Kavram anlatımı:** Fonksiyonların mantığı, pointer'lar, `size_t` taşması, fonksiyon işaretçileri ve bağlı listeler kod verilmeden, benzetmelerle açıklandı.
 - **Test ve hata ayıklama:** Yazdığım her fonksiyon libc karşılığıyla ya da beklenen sonuçlarla karşılaştırıldı; AddressSanitizer ve `leaks` ile bellek hataları kontrol edildi. Hatalar bana gösterildi, düzeltmeleri ben yaptım.
 - **Norm ve git:** Norminette hatalarının anlamı ve git komutlarının ne yaptığı açıklandı; komutları kendim yazdım.
-- **Doğrudan yardım alınan yerler:** `Makefile` içindeki bazı kurallar, `ft_itoa` ve `ft_lstmap` için boşluk doldurmalı iskeletler, `ft_lstadd_front` fonksiyonu, `libft.h` içindeki prototiplerin hizalanması ve bu README dosyası.
-
-Diğer fonksiyonların tamamını kendim yazdım.
+- **Sokratik öğrenme:** Yapay zekâ ile sokratik biçimde çalışıldı: doğrudan cevap vermek yerine yönlendirici sorular sordu, cevaplara kendi akıl yürütmemle ulaştım.

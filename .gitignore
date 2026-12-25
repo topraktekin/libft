@@ -2,3 +2,9 @@
 *.a
 en.subject.pdf
 main.c
+a.out
+lmain
+wc
+wc.h
+*.dSYM/
+.DS_Store
